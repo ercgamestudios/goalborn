@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Goalborn — Ekip Daveti</title>
+<link rel="icon" href="../img/ikon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta name="description" content="Goalborn Ekip Ligi daveti: ekibe katıl, birlikte ligde yükselin.">
+<meta property="og:title" content="Goalborn — Ekibime katıl!">
+<meta property="og:description" content="Goalborn Ekip Ligi: davet koduyla ekibe katıl, birlikte ligde yükselelim. App Store ve Google Play'de ücretsiz.">
+<meta property="og:image" content="https://ercgamestudios.github.io/goalborn/img/logo.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0710">
+<style>
+  :root { --sari:#f5c542; --koyu:#0b0710; --kart:#171022; --yazi:#ffffff; --soluk:#b9b3c6; --mor:#8a4dff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; background:var(--koyu); color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  body { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px 16px;
+         background:radial-gradient(120% 80% at 50% 0%, #2a1840 0%, var(--koyu) 60%); }
+  main { width:100%; max-width:420px; text-align:center; }
+  .logo { margin:0; line-height:0; }
+  .logo img { width:120px; height:120px; border-radius:50%; box-shadow:0 10px 36px rgba(0,0,0,.45); }
+  .rozet { display:inline-block; margin:18px 0 6px; padding:6px 14px; border-radius:999px; background:var(--mor); font-weight:800; letter-spacing:2px; font-size:13px; }
+  h2 { margin:6px 0 4px; font-size:24px; }
+  .slogan { margin:0 0 20px; color:var(--soluk); font-size:15px; }
+  .kodkutu { background:var(--kart); border:2px dashed var(--sari); border-radius:18px; padding:16px; margin:0 0 12px; }
+  .kodbas { margin:0; color:var(--soluk); font-size:13px; letter-spacing:2px; font-weight:700; }
+  .kod { margin:6px 0 10px; font-size:40px; font-weight:900; letter-spacing:8px; color:var(--sari); font-family:ui-monospace,Menlo,Consolas,monospace; word-break:break-all; }
+  button.kopya { border:0; border-radius:12px; padding:10px 18px; font-weight:800; font-size:15px; background:#fff; color:#000; cursor:pointer; }
+  ol { text-align:left; margin:16px 0 22px; padding-left:22px; color:#e9e5f1; font-size:15px; line-height:1.55; }
+  ol b { color:var(--sari); }
+  a.btn { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:15px 18px; margin:0 0 12px;
+          border-radius:16px; font-weight:800; font-size:17px; text-decoration:none; }
+  a.ios { background:#fff; color:#000; }
+  a.and { background:var(--sari); color:#1a1206; }
+  a.btn svg { width:22px; height:22px; flex:none; }
+  .not { margin-top:14px; font-size:13px; color:var(--soluk); }
+  .yok .kodkutu, .yok #adimlar { display:none; }
+</style>
+</head>
+<body>
+<main id="ana">
+  <h1 class="logo"><img src="../img/logo.png" alt="Goalborn"></h1>
+  <div class="rozet" id="t_rozet">EKİP LİGİ</div>
+  <h2 id="t_baslik">Ekibe davet edildin!</h2>
+  <p class="slogan" id="t_slogan">Birlikte gol at, birlikte ligde yüksel.</p>
+  <div class="kodkutu">
+    <p class="kodbas" id="t_kodbas">DAVET KODU</p>
+    <p class="kod" id="kod">——</p>
+    <button class="kopya" id="kopya" type="button">Kodu kopyala</button>
+  </div>
+  <ol id="adimlar">
+    <li id="t_a1"><b>Goalborn</b>'u aşağıdan ücretsiz indir (yüklüyse güncelle).</li>
+    <li id="t_a2">Ana menüde <b>EKİP LİGİ</b>'ne dokun.</li>
+    <li id="t_a3"><b>KODLA KATIL</b>'a dokun, kodu yaz ve ekibe katıl.</li>
+  </ol>
+  <a class="btn ios" id="ios" href="https://apps.apple.com/tr/app/goalborn-football-life/id6834108776">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.4-4.1zM14 5.2c.7-.8 1.1-1.9 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+    <span id="t_ios">App Store'dan indir</span>
+  </a>
+  <a class="btn and" id="and" href="https://play.google.com/store/apps/details?id=com.ercgamestudios.goalbornfootball">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.2c-.3.3-.4.7-.4 1.2v17.2c0 .5.1.9.4 1.2l.1.1 9.6-9.6v-.2L3.7 2.1l-.1.1zm12.9 12.9-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.2c1.1.6 1.1 1.6 0 2.2l-3.8 2.2-.1-.1zm-.1.1L13.1 12l-9.5 9.8c.4.4.9.4 1.6.1l11.2-6.7m0-6.4L5.2 2.3c-.7-.4-1.2-.3-1.6.1L13.1 12l3.3-3.2z"/></svg>
+    <span id="t_and">Google Play'den indir</span>
+  </a>
+  <p class="not" id="t_not">Ücretsiz · Mağazada ara: “Goalborn Football Life”</p>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var kod = (q.get('k') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 12);
+  var tr = /^tr/i.test(navigator.language || '');
+  var M = tr ? null : {
+    t_rozet: 'TEAM LEAGUE', t_baslik: "You've been invited to a team!", t_slogan: 'Score together, climb the league together.',
+    t_kodbas: 'INVITE CODE', kopya: 'Copy code',
+    t_a1: 'Download <b>Goalborn</b> for free below (update it if you already have it).',
+    t_a2: 'On the main menu, tap <b>TEAM LEAGUE</b>.', t_a3: 'Tap <b>JOIN WITH CODE</b>, enter the code and join the team.',
+    t_ios: 'Download on the App Store', t_and: 'Get it on Google Play', t_not: 'Free · Search the store for “Goalborn Football Life”'
+  };
+  if (M) { document.documentElement.lang = 'en'; document.title = 'Goalborn — Team Invite';
+    for (var id in M) { var e = document.getElementById(id); if (e) e.innerHTML = M[id]; } }
+  var kopyaYazi = document.getElementById('kopya').textContent;
+  if (kod.length >= 4) { document.getElementById('kod').textContent = kod; }
+  else { document.getElementById('ana').className = 'yok';
+         document.getElementById('t_baslik').textContent = tr ? 'Goalborn Ekip Ligi' : 'Goalborn Team League'; }
+  document.getElementById('kopya').onclick = function () {
+    var b = this, ok = function () { b.textContent = tr ? 'Kopyalandı ✓' : 'Copied ✓'; setTimeout(function () { b.textContent = kopyaYazi; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(kod).then(ok, function () {});
+    else { var t = document.createElement('textarea'); t.value = kod; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); ok(); } catch (e) {} document.body.removeChild(t); }
+  };
+  // Google Play: kurulum kaynağı "ekip" olarak görünsün
+  document.getElementById('and').href = 'https://play.google.com/store/apps/details?id=com.ercgamestudios.goalbornfootball&referrer=' +
+    encodeURIComponent('utm_source=whatsapp&utm_medium=davet&utm_campaign=ekip');
+  if (!tr) document.getElementById('ios').href = 'https://apps.apple.com/app/goalborn-football-life/id6834108776';
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  if (ios) document.getElementById('and').style.display = 'none';
+  if (android) document.getElementById('ios').style.display = 'none';
+})();
+</script>
+</body>
+</html>
